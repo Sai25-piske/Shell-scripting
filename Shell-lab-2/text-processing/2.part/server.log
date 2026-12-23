@@ -1,0 +1,12 @@
+INFO Server started
+INFO SSH service running
+WARNING CPU usage reached 75%
+ERROR Disk space check failed
+INFO Memory usage normal
+WARNING Memory usage reached 85%
+ERROR Nginx service stopped
+INFO SSH service running
+ERROR Database connection failed
+WARNING Disk usage reached 90%
+INFO Server monitoring active
+EOF

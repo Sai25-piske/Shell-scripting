@@ -1,0 +1,10 @@
+INFO Application started
+INFO Database connected
+WARNING High memory usage
+ERROR Database connection failed
+INFO Retrying database connection
+ERROR Connection timeout
+WARNING CPU usage high
+ERROR Application crashed
+INFO Application restarted
+EOF 
