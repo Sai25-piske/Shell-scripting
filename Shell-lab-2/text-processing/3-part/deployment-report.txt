@@ -1,0 +1,17 @@
+Deployment Failure Analyzer
+---------------------------
+
+Success count: 4
+Failure count: 2
+
+Failed entries:
+5:FAILED EC2 connection timeout
+8:FAILED Container startup failed
+
+Last 4 log entries:
+FAILED Container startup failed
+INFO Checking application logs
+SUCCESS Application health check passed
+EOF
+
+Deployment Status: FAILED
