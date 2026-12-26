@@ -1,0 +1,11 @@
+cat > deployment.log <<EOF
+INFO Starting deployment
+SUCCESS Docker image built
+SUCCESS Image pushed to registry
+FAILED EC2 connection timeout
+INFO Retrying connection
+SUCCESS EC2 connection established
+FAILED Container startup failed
+INFO Checking application logs
+SUCCESS Application health check passed
+EOF
